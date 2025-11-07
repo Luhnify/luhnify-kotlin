@@ -1,0 +1,1 @@
+rootProject.name = "bello-validation-sdk-kotlin"
