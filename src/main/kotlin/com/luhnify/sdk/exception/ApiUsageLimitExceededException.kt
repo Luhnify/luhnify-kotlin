@@ -1,4 +1,4 @@
-package com.bello.validationsdk.exception
+package com.luhnify.sdk.exception
 
 class ApiUsageLimitExceededException(message: String) : ApiException(
     message,

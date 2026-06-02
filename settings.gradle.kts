@@ -1,1 +1,1 @@
-rootProject.name = "bello-validation-sdk-kotlin"
+rootProject.name = "luhnify-sdk-kotlin"

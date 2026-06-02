@@ -1,9 +1,9 @@
-package com.bello.validationsdk.client
+package com.luhnify.sdk.client
 
-import com.bello.validationsdk.exception.ApiUsageLimitExceededException
-import com.bello.validationsdk.exception.DocumentValidationException
-import com.bello.validationsdk.model.ValidationPayload
-import com.bello.validationsdk.model.ValidationResult
+import com.luhnify.sdk.exception.ApiUsageLimitExceededException
+import com.luhnify.sdk.exception.DocumentValidationException
+import com.luhnify.sdk.model.ValidationPayload
+import com.luhnify.sdk.model.ValidationResult
 import kotlinx.coroutines.test.runTest
 import okhttp3.OkHttpClient
 import okhttp3.mockwebserver.MockResponse

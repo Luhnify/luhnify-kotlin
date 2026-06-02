@@ -1,4 +1,4 @@
-package com.bello.validationsdk.model
+package com.luhnify.sdk.model
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

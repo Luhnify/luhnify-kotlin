@@ -1,4 +1,4 @@
-package com.bello.validationsdk.exception
+package com.luhnify.sdk.exception
 
 class DocumentValidationException(
     message: String,

@@ -1,4 +1,4 @@
-package com.bello.validationsdk.exception
+package com.luhnify.sdk.exception
 
 import java.io.IOException
 
