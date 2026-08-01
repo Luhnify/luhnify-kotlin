@@ -12,7 +12,7 @@ import retrofit2.Retrofit
 
 class ValidationClient(
     private val apiKey: String,
-    private val baseUrl: String = "https://api.luhnify.com/",
+    private val baseUrl: String = "https://luhnify.com/",
     private val okHttpClient: OkHttpClient = OkHttpClient() 
 ) {
     private val authHeader = "$apiKey"
